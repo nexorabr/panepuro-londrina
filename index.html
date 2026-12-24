@@ -1,0 +1,109 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Pane Puro · Pão e Café · Londrina</title><meta name="description" content="Pane Puro, pão e café em Londrina. Veja a vitrine e peça pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=Hanken+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--noite:#14203a;--noite2:#0d1628;--crosta:#c9772e;--trigo:#e9b866;--farinha:#f6eedf;--tinta:#1b1a17;--p:clamp(20px,5vw,64px)}
+*{box-sizing:border-box;margin:0}
+img{display:block;max-width:100%;height:auto}
+html,body{overflow-x:clip}
+body{font:400 17px/1.55 "Hanken Grotesk",sans-serif;background:var(--farinha);color:var(--tinta)}
+h1,h2,h3{font-family:"Cormorant Garamond",serif;font-weight:700;line-height:.98}
+.w{padding:0 var(--p);max-width:1280px;margin:0 auto}
+.bt,.bt2{display:inline-block;padding:15px 26px;font-weight:700;text-decoration:none;border-radius:4px;font-size:16px}
+.bt{background:var(--crosta);color:#fff}.bt2{border:2px solid var(--trigo);color:var(--trigo)}
+.nav{background:var(--noite);position:relative;top:0;left:0;right:0;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:18px var(--p);color:var(--farinha)}
+.nav b{font:700 26px "Cormorant Garamond",serif}.nav a{color:var(--trigo);font-weight:700;text-decoration:none;font-size:15px}
+.hero{background:var(--noite);color:var(--farinha);display:grid;grid-template-columns:minmax(0,1fr);position:relative}
+.hero .pic{aspect-ratio:1/1.05;overflow:hidden}.hero .pic img{width:100%;height:100%;object-fit:cover}
+.hero .tx{padding:36px var(--p) 56px}
+.hero h1{font-size:clamp(50px,13vw,108px);color:var(--farinha)}.hero h1 em{color:var(--trigo)}
+.hero p{margin:20px 0 28px;max-width:34ch;font-size:19px;color:#d9d2c3}
+.hero .bs{display:flex;gap:12px;flex-wrap:wrap}
+.faixa{background:var(--crosta);color:#fff;padding:22px var(--p);display:flex;gap:10px 36px;justify-content:center;flex-wrap:wrap;font-weight:700;text-align:center}
+.faixa span{font:700 30px "Cormorant Garamond",serif;margin-right:6px}
+section{padding:72px 0}
+h2{font-size:clamp(40px,9vw,72px);margin-bottom:12px}
+.lead{max-width:46ch;margin-bottom:34px;color:#4a463e}
+.vit{background:var(--farinha)}
+.its{display:grid;gap:34px;grid-template-columns:minmax(0,1fr)}
+.it{background:var(--noite);color:var(--farinha);box-shadow:10px 10px 0 var(--crosta);margin-right:10px}
+.it .pic{aspect-ratio:10/9;overflow:hidden}.it .pic img{width:100%;height:100%;object-fit:cover}
+.it .tx{padding:22px 22px 26px}.it h3{font-size:36px;color:var(--trigo);margin:4px 0 8px}.it p{color:#d9d2c3;margin-bottom:18px}
+.nn{font:700 14px "Hanken Grotesk";letter-spacing:.14em;color:var(--trigo)}
+.casa{background:var(--noite2);color:var(--farinha)}
+.casa .gr{display:grid;gap:32px;grid-template-columns:minmax(0,1fr);align-items:center}
+.casa .pic{overflow:hidden}.casa h2{color:var(--farinha)}.casa h2 em{color:var(--trigo)}
+.casa p{color:#d9d2c3;max-width:44ch;margin-bottom:14px}
+.frase{background:var(--trigo);padding:64px var(--p);text-align:center}
+.frase p{font:700 clamp(34px,8vw,66px)/1.02 "Cormorant Garamond",serif;max-width:18ch;margin:0 auto;color:var(--noite)}
+.gal .gs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.g{overflow:hidden;aspect-ratio:1/1}.g img{width:100%;height:100%;object-fit:cover}
+.g1,.g5{grid-column:span 2;aspect-ratio:16/10}
+.dep{background:var(--noite);color:var(--farinha)}.dep h2{color:var(--farinha)}
+.rvs{display:grid;gap:22px;grid-template-columns:minmax(0,1fr)}
+.rv{background:var(--noite2);padding:26px;border-left:6px solid var(--crosta)}
+.st{color:var(--trigo);letter-spacing:.2em;margin-bottom:10px}
+.rv blockquote{font-size:18px;margin-bottom:14px;color:#e8e1d2}.rv figcaption{color:var(--trigo);font-size:14px;font-weight:700}
+.ped{background:var(--farinha)}
+form[data-pedido]{background:#fff;padding:26px;border:2px solid var(--noite);box-shadow:8px 8px 0 var(--noite);margin-right:8px}
+fieldset{border:0;padding:0;display:grid;gap:10px;margin-bottom:18px}legend{font:700 30px "Cormorant Garamond",serif;margin-bottom:10px}
+fieldset label{display:block;padding:13px 16px;border:2px solid #d6cdb9;border-radius:4px;font-weight:500}
+fieldset label input{margin-right:10px;accent-color:var(--crosta)}
+label:has(input[type=checkbox]:checked){background:var(--noite);border-color:var(--noite);color:var(--farinha)}
+label:has(:focus-visible){outline:3px solid var(--crosta)}
+form input[type=text]{width:100%;padding:13px;border:2px solid #d6cdb9;margin:6px 0 16px;font:inherit}
+[data-msg]{background:var(--farinha);padding:14px;margin-bottom:16px;font-size:15px}
+.duv{background:#efe5d0}
+details{border-bottom:2px solid var(--noite);padding:20px 0}summary{font:700 28px "Cormorant Garamond",serif;cursor:pointer}
+details p{margin-top:10px;max-width:56ch}
+.hor{background:var(--noite);color:var(--farinha)}.hor h2{color:var(--farinha)}
+.hor ul{list-style:none;padding:0;margin:20px 0 28px;max-width:420px}
+.hor li{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid #34436a}.hor li b{color:var(--trigo)}
+.hor .ad{color:#d9d2c3;margin-bottom:22px}
+footer{background:var(--noite2);color:#a9a394;padding:26px var(--p) 110px;font-size:14px;text-align:center}
+.fix{position:fixed;left:16px;right:16px;bottom:14px;z-index:9;text-align:center;transform:translateY(170%);transition:transform .35s;box-shadow:0 6px 20px #0006}
+.fix.on{transform:none}
+@media(min-width:900px){
+.nav{position:absolute;background:none}.g7,.g8{grid-column:span 2;aspect-ratio:2/1}
+.hero{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);min-height:100vh;max-height:900px}
+.hero .tx{grid-column:1;grid-row:1;align-self:center;padding:120px var(--p) 60px}
+.hero .pic{grid-column:2;grid-row:1;aspect-ratio:auto;height:100%}
+.its{grid-template-columns:repeat(2,minmax(0,1fr))}.it:last-child{grid-column:span 2}
+.it:last-child{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.it:last-child .pic{aspect-ratio:auto}
+.casa .gr{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)}
+.gal .gs{grid-template-columns:repeat(4,minmax(0,1fr))}.g1,.g5{grid-column:span 2}
+.rvs{grid-template-columns:repeat(3,minmax(0,1fr))}.fix{display:none}
+}
+</style></head><body>
+<header class="nav"><b>Pane Puro</b><a href="#pedido">Fazer pedido</a></header>
+<main>
+<div class="hero"><div class="pic" data-entra="foto"><div class="pic" style="aspect-ratio:auto;height:100%"><img src="img/hero.jpg" alt="Croissant, palito de massa e copo Pane Puro" width="1400" height="1380"></div></div>
+<div class="tx"><h1 data-abre="0">Pão e café,<br><em>com tempo.</em></h1><p data-abre="1">Pão de fermentação, vitrine de doces e o café da manhã da Pane Puro, em Londrina.</p>
+<div class="bs" data-abre="2"><a data-btn class="bt" target="_blank" rel="noopener" href="https://wa.me/5543988273546?text=Oi%2C%20Pane%20Puro%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido.">Pedir no WhatsApp</a><a data-btn class="bt2" href="#vitrine">Ver a vitrine</a></div></div></div>
+<div class="faixa"><div><span>4,6</span>nota no Google</div><div><span>256</span>avaliações</div><div>Pão e café</div></div>
+<section class="vit" id="vitrine"><div class="w"><h2>O que sai do balcão</h2><p class="lead">Cada item abaixo tem a sua foto. Toque em pedir e a mensagem já vai pronta para o WhatsApp.</p><div class="its"><article class="it" data-entra="foto"><div class="pic"><img src="img/pao.jpg" alt="Pão de fermentação" loading="lazy" width="1000" height="900"></div><div class="tx"><span class="nn">01</span><h3>Pão de fermentação</h3><p>Miolo aberto e casca dourada, como aparece na foto.</p><a data-btn class="bt" target="_blank" rel="noopener" href="https://wa.me/5543988273546?text=Oi%2C%20Pane%20Puro%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20P%C3%A3o%20de%20fermenta%C3%A7%C3%A3o.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F">Pedir este</a></div></article><article class="it" data-entra="foto"><div class="pic"><img src="img/doces.jpg" alt="Vitrine de doces" loading="lazy" width="1000" height="900"></div><div class="tx"><span class="nn">02</span><h3>Vitrine de doces</h3><p>Doces e bolos em bandejas, na vitrine da casa.</p><a data-btn class="bt" target="_blank" rel="noopener" href="https://wa.me/5543988273546?text=Oi%2C%20Pane%20Puro%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Vitrine%20de%20doces.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F">Pedir este</a></div></article><article class="it" data-entra="foto"><div class="pic"><img src="img/torta.jpg" alt="Torta com café" loading="lazy" width="1000" height="900"></div><div class="tx"><span class="nn">03</span><h3>Torta com café</h3><p>A torta servida na mesa, ao lado do café.</p><a data-btn class="bt" target="_blank" rel="noopener" href="https://wa.me/5543988273546?text=Oi%2C%20Pane%20Puro%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Torta%20com%20caf%C3%A9.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F">Pedir este</a></div></article><article class="it" data-entra="foto"><div class="pic"><img src="img/toast.jpg" alt="Toast com figo e presunto" loading="lazy" width="1000" height="900"></div><div class="tx"><span class="nn">04</span><h3>Toast com figo e presunto</h3><p>Presunto e figo frescos sobre o pão, com um fio de mel.</p><a data-btn class="bt" target="_blank" rel="noopener" href="https://wa.me/5543988273546?text=Oi%2C%20Pane%20Puro%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Toast%20com%20figo%20e%20presunto.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F">Pedir este</a></div></article><article class="it" data-entra="foto"><div class="pic"><img src="img/croi.jpg" alt="Croissant" loading="lazy" width="1000" height="900"></div><div class="tx"><span class="nn">05</span><h3>Croissant</h3><p>Croissant folhado, bem dourado, servido com o palito de massa.</p><a data-btn class="bt" target="_blank" rel="noopener" href="https://wa.me/5543988273546?text=Oi%2C%20Pane%20Puro%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Croissant.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F">Pedir este</a></div></article></div></div></section>
+<section class="casa"><div class="w gr"><div class="pic" data-entra="foto"><div class="pic"><img src="img/casa.jpg" alt="Fachada da Pane Puro Pão e Café" width="1200" height="1000" loading="lazy"></div></div>
+<div><h2>A casa na <em>Foz do Iguaçu</em></h2><p>Pane Puro, pão e café. Balcão de vidro, banquetas de madeira e luz baixa logo na entrada.</p><p>R. Foz do Iguaçu, 90, Loja 2, Bancários, Londrina.</p><a data-btn class="bt" target="_blank" rel="noopener" href="https://maps.google.com/?cid=7771001073002373599">Ver no mapa</a></div></div></section>
+<div class="frase"><p data-palavras>Coisas boas levam tempo.</p></div>
+<section class="gal"><div class="w"><h2>De pertinho</h2><p class="lead">Detalhes da vitrine e da mesa.</p><div class="gs"><div class="g g1"><img src="img/g1.jpg" alt="" loading="lazy" width="700" height="700"></div><div class="g g2"><img src="img/g2.jpg" alt="" loading="lazy" width="700" height="700"></div><div class="g g3"><img src="img/g3.jpg" alt="" loading="lazy" width="700" height="700"></div><div class="g g4"><img src="img/g4.jpg" alt="" loading="lazy" width="700" height="700"></div><div class="g g6"><img src="img/g6.jpg" alt="" loading="lazy" width="700" height="700"></div><div class="g g5"><img src="img/g5.jpg" alt="" loading="lazy" width="700" height="700"></div><div class="g g7"><img src="img/g7.jpg" alt="" loading="lazy" width="700" height="700"></div><div class="g g8"><img src="img/g8.jpg" alt="" loading="lazy" width="700" height="700"></div></div></div></section>
+<section class="dep"><div class="w"><h2>Quem deu 5 estrelas</h2><div class="rvs"><figure class="rv"><div class="st">★★★★★</div><blockquote>Foi uma grata surpresa esse lugar, longe das grandes vias, mas com um cardápio básico muito bem feito. Tudo que provei estava ótimo, e ainda levei um pão italiano maravilhoso para casa. Recomendo demais.</blockquote><figcaption>Andre M. · 3 meses atrás, no Google</figcaption></figure><figure class="rv"><div class="st">★★★★★</div><blockquote>Achei o café da manhã muito gostoso, comi um brunch com bacon, os ovos no ponto certo, servido com um creme maravilhoso e croissant perfeito… eu amei, restaurante que consegue fazer o máximo com ovos tem meu coração! Café da manhã perfeito mesmo!</blockquote><figcaption>Laura V. · 5 meses atrás, no Google</figcaption></figure><figure class="rv"><div class="st">★★★★★</div><blockquote>Lugar muito aconchegante, fresquinho, comemos um brunch de bacon, e um cappuccino gelado estava perfeito, atendimento impecável, eu e meu marido amamos a experiência.</blockquote><figcaption>Luana C. · 2 meses atrás, no Google</figcaption></figure></div></div></section>
+<section class="ped" id="pedido"><div class="w"><h2>Monte o seu pedido</h2><p class="lead">Marque o que quer e envie. A mensagem se escreve sozinha.</p>
+<form data-pedido="5543988273546" data-oi="Oi, Pane Puro! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="O que tem hoje e qual o valor?"><fieldset><legend>O que vai hoje?</legend><label><input type="checkbox" value="Pão de fermentação" checked>Pão de fermentação</label><label><input type="checkbox" value="Doces da vitrine">Doces da vitrine</label><label><input type="checkbox" value="Torta">Torta</label><label><input type="checkbox" value="Toast com figo e presunto">Toast com figo e presunto</label><label><input type="checkbox" value="Croissant">Croissant</label><label><input type="checkbox" value="Café">Café</label></fieldset>
+<label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+<p data-msg aria-live="polite">Oi, Pane Puro! Vim pelo site e quero fazer um pedido.</p><a data-btn data-envia class="bt" href="https://wa.me/5543988273546" target="_blank" rel="noopener">Enviar no WhatsApp</a></form></div></section>
+<section class="duv"><div class="w"><h2>Dúvidas</h2>
+<details><summary>Como faço o pedido?</summary><p>Marque os itens em "Monte o seu pedido" e envie. A conversa abre no WhatsApp com a mensagem pronta.</p></details>
+<details><summary>Quanto custa?</summary><p>Os valores a gente passa na conversa, pelo WhatsApp.</p></details>
+<details><summary>Tem entrega?</summary><p>Pergunte no WhatsApp.</p></details>
+<details><summary>Qual o horário?</summary><p>Terça a sexta, das 9h às 18h30. Sábado, das 8h às 18h. Domingo, das 8h30 às 17h. Segunda fechado.</p></details>
+<details><summary>Dá para ir até aí?</summary><p>Dá. Estamos na R. Foz do Iguaçu, 90, Loja 2, Bancários, Londrina.</p></details></div></section>
+<section class="hor"><div class="w"><h2>Horário e endereço</h2><ul><li>Segunda<b>Fechado</b></li><li>Terça a sexta<b>9h às 18h30</b></li><li>Sábado<b>8h às 18h</b></li><li>Domingo<b>8h30 às 17h</b></li></ul>
+<p class="ad">R. Foz do Iguaçu, 90, Loja 2, Bancários<br>Londrina, PR, 86061-000</p><a data-btn class="bt" target="_blank" rel="noopener" href="https://wa.me/5543988273546?text=Oi%2C%20Pane%20Puro%21%20Vim%20pelo%20site.">Chamar no WhatsApp</a></div></section>
+</main>
+<footer>Pane Puro · Pão e Café · Londrina, PR</footer>
+<a data-btn class="bt fix" id="fix" target="_blank" rel="noopener" href="https://wa.me/5543988273546?text=Oi%2C%20Pane%20Puro%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido.">Pedir no WhatsApp</a>
+<script src="kit.js" defer></script>
+<script>addEventListener('scroll',()=>document.getElementById('fix').classList.toggle('on',scrollY>700),{passive:true})</script>
+</body></html>
